@@ -1,0 +1,6 @@
+{
+  "name": "Koshili Bakery",
+  "description": "Koshili Bakery in Madhyapur Thimi, Nepal. Freshly baked cakes, pastries, artisan breads, hand-pleated momo, pizza, noodles, coffee, and snacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
